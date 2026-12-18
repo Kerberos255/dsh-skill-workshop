@@ -70,3 +70,4 @@ test('syntactically valid but untrusted sources fail evidence check without retr
   assert.deepEqual(f.diags.map(x=>x.event),['learning.json-valid']);
  }finally{f.dispose()}
 });
+

@@ -131,3 +131,4 @@ export default class SkillWorkshop extends PluginConfig {
 }
 const initializers=[];
 for(const name of ['catalog','readSkill','propose','readProposal','importSkill','applyProposal','rejectProposal','recheckPublications','startLearning','cancelLearning'])Remote(SkillWorkshop.prototype[name],{kind:'method',name,static:false,private:false,addInitializer:fn=>initializers.push(fn)});
+

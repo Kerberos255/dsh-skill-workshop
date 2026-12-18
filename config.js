@@ -12,3 +12,4 @@ export const schema=defineConfig({enabled:true,workspace:'',targetRoot:'project'
  historyDays:v=>Number.isSafeInteger(v)&&v>=0&&v<=3650,maxHistory:v=>Number.isSafeInteger(v)&&v>=0&&v<=10000,
  agentPreset:v=>/^[a-z0-9-]{1,80}$/.test(v),reviewInputTokens:v=>Number.isSafeInteger(v)&&v>=1000&&v<=32768,reviewOutputTokens:v=>Number.isSafeInteger(v)&&v>=512&&v<=16384,minTurnEvents:v=>Number.isSafeInteger(v)&&v>=2&&v<=1000,
 });
+

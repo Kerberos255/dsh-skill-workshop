@@ -185,3 +185,4 @@ export class Workshop {
  reject(cwd,id){const proposal=this.proposal(cwd,id);if(proposal.state!=='pending')throw new Error('此提案已经处理');this.db.prepare("UPDATE proposals SET state='rejected' WHERE id=?").run(id);this.learningStore.prune(cwd);return this.proposal(cwd,id);}
  close(){this.publications.close();this.db.close();}
 }
+
