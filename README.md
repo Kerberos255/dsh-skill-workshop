@@ -28,7 +28,7 @@
 
 历史记录默认保留。可在设置页限制已发布/已拒绝提案的保留天数和数量；待审及恢复中的提案始终保留，技能文件不受这些限制影响。突然退出测试覆盖文件交换、SQLite 提交和恢复目录清理；实际断电及文件系统持久性仍需独立演练。
 
-本插件为本地项目独立实现，参考本机 OpenClaw 的自主学习及发布策略与 DSH 原生 Registry、filesystem 和 Agent maintenance 契约。闲置保留策略为本插件的可配置选择。兼容官方桌面 `0.2.0-rc.2`、开发 SDK `0.2.1-alpha.1`；使用 Node 内置 SQLite 和有界 ZIP 读取，不新增服务进程。
+本插件为本地项目独立实现，参考本机 OpenClaw 的自主学习及发布策略与 DSH 原生 Registry、filesystem 和 Agent maintenance 契约。闲置保留策略为本插件的可配置选择。兼容官方桌面 `0.3.0-rc.4` 及更新的兼容版本（见 `package.json`）；使用 Node 内置 SQLite 和有界 ZIP 读取，不新增服务进程。
 
 技能复查模型请求始终携带 DSH Session 标识：Agent 维护任务使用真实 Session，设置页手动触发时使用按工作区确定的稳定标识，以兼容 OpenCode Go 的 `x-opencode-session`。输出预算同时遵守模型默认上限与上下文余量。未返回完成状态、请求中止、服务端错误及 `max-tokens` 截断分别报告清晰的错误信息和固定诊断代码；任何不完整 JSON 均不得发布为技能。
 
